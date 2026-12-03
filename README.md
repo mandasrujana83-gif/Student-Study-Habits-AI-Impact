@@ -72,9 +72,6 @@ The interactive dashboard includes:
 - The High AI Usage group had an average exam score of 72, compared with 67 for the No Usage group.
 - Average performance was the largest performance category, representing 46.88% of students.
 *Group-level exam scores are rounded to whole numbers as displayed in the dashboard.*
-## Conclusion
-The analysis identifies associations between study hours, attendance, AI tool usage, and student exam performance.
-The dashboard helps explore these patterns through interactive filters and visualizations. The findings describe the available dataset and do not establish causal relationships.
 ## Dashboard Preview
 ![Student Study Habits & AI Impact Analysis Dashboard](Screenshot%202026-12-03%20211419.png)
 **Note:** Add your actual Power BI dashboard screenshot to the `images` folder and name it `dashboard.png`.
@@ -94,5 +91,6 @@ Student-Study-Habits-AI-Impact/
 ```
 ## Author
 **Manda Srujana**
-Aspiring Data Analyst
-Skills demonstrated: Power BI, Power Query, DAX, Data Cleaning, Data Visualization, and Data Analysis.
+## Conclusion
+The analysis identifies associations between study hours, attendance, AI tool usage, and student exam performance.
+The dashboard helps explore these patterns through interactive filters and visualizations. The findings describe the available dataset and do not establish causal relationships.
